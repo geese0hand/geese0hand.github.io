@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>熊猫影院 | 城市社区影院观影指南_熊猫影院</title>
+<meta name="description" content="熊猫影院是面向城市家庭的社区影院品牌，提供亲子动画、文艺片、经典修复与主题观影活动，熊猫影院以舒适座椅与轻食吧台打造轻松观影体验。">
+<meta name="keywords" content="熊猫影院,社区影院,亲子观影,文艺电影,主题影厅,观影活动">
+<link rel="canonical" href="https://www.xiongmaoyingyuan.example/">
+<meta property="og:title" content="熊猫影院 | 城市社区影院观影指南">
+<meta property="og:description" content="熊猫影院提供亲子动画、文艺片、经典修复与主题观影活动，打造轻松舒适的社区观影体验。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-2:#2a9d8f;
+  --accent:#e9b949;
+  --ink:#1d2b2a;
+  --muted:#5c6f6c;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --line:#dbe6e2;
+  --shadow:0 10px 30px rgba(20,60,52,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline;}
+ul{list-style:none;}
+.container{width:92%;max-width:1180px;margin:0 auto;}
+.section{padding:64px 0;}
+.section-head{margin-bottom:32px;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--brand-2);
+  font-weight:700;text-transform:uppercase;margin-bottom:8px;
+}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.3;color:var(--ink);}
+h3{font-size:1.1rem;margin-bottom:8px;color:var(--brand);}
+p{color:#33413f;margin-bottom:12px;}
+.lead{color:var(--muted);max-width:70ch;}
+
+/* Header */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--ink);}
+.logo:hover{text-decoration:none;}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:900;
+}
+nav.main-nav ul{display:flex;gap:6px;align-items:center;}
+nav.main-nav a{
+  display:block;padding:8px 12px;border-radius:999px;font-size:.94rem;color:#2c3d3a;font-weight:600;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:#e3efeb;text-decoration:none;color:var(--brand);}
+.nav-actions{display:flex;align-items:center;gap:8px;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  border:1px solid transparent;border-radius:999px;padding:9px 18px;
+  font-size:.92rem;font-weight:700;cursor:pointer;background:#fff;color:var(--brand);
+  transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn:hover{transform:translateY(-1px);}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,92,.25);}
+.btn-primary:hover{background:#17806a;color:#fff;}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand);}
+.btn:focus-visible{outline:3px solid rgba(42,157,143,.4);outline-offset:2px;}
+.menu-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:42px;font-size:1.2rem;cursor:pointer;color:var(--brand);
+}
+.mobile-nav{display:none;border-top:1px solid var(--line);padding:10px 0 18px;}
+.mobile-nav.open{display:block;}
+.mobile-nav ul{display:flex;flex-direction:column;gap:4px;}
+.mobile-nav a{display:block;padding:10px 12px;border-radius:10px;font-weight:600;}
+.mobile-nav a:hover{background:#e3efeb;text-decoration:none;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 420px at 82% -10%,rgba(42,157,143,.28),transparent 62%),
+    radial-gradient(700px 340px at 0% 110%,rgba(233,185,73,.22),transparent 60%),
+    linear-gradient(160deg,#e8f3ef 0%,#f4f8f6 60%);
+  padding:72px 0 60px;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;}
+.hero h1{
+  font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.18;letter-spacing:-.5px;margin-bottom:16px;color:var(--ink);
+}
+.hero h1 span{color:var(--brand);}
+.hero .sub{font-size:1.06rem;color:#3c4f4b;max-width:58ch;margin-bottom:24px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px;}
+.hero-meta{display:flex;flex-wrap:wrap;gap:18px;color:var(--muted);font-size:.9rem;}
+.hero-meta b{color:var(--brand);font-size:1.05rem;}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* Search */
+.search-bar{
+  display:flex;gap:10px;margin-top:24px;max-width:520px;
+  background:#fff;padding:8px;border-radius:999px;border:1px solid var(--line);
+  box-shadow:0 4px 14px rgba(20,60,52,.06);
+}
+.search-bar input{
+  flex:1;border:0;outline:0;padding:8px 14px;font-size:.95rem;background:transparent;color:var(--ink);
+  font-family:inherit;
+}
+.search-bar button{border:0;}
+.search-hint{font-size:.85rem;color:var(--muted);margin-top:8px;min-height:1.2em;}
+.search-hint strong{color:var(--brand);}
+
+/* Cards / grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(20,60,52,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd8d1;}
+.card:focus-within{border-color:var(--brand-2);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1;}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--ink);}
+.card-body p{font-size:.93rem;color:var(--muted);margin:0;flex:1;}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.06em;
+  color:#12655a;background:#dff0eb;border-radius:999px;padding:3px 10px;
+}
+.price{color:var(--brand);font-weight:800;font-size:.95rem;}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:#38605a;border-radius:999px;
+  padding:7px 16px;font-size:.88rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* Info list */
+.info-band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.info-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:32px 0;}
+.stat{text-align:center;}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2rem);color:var(--brand);line-height:1.2;}
+.stat span{font-size:.86rem;color:var(--muted);}
+
+/* Split section */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;}
+.split-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.split-img img{width:100%;aspect-ratio:5/4;object-fit:cover;}
+
+/* Timeline / schedule */
+.schedule{display:flex;flex-direction:column;gap:12px;}
+.slot{
+  display:flex;align-items:center;gap:18px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:14px 18px;transition:border-color .18s ease,background .18s ease;
+}
+.slot:hover{border-color:#bfd8d1;background:#fbfdfc;}
+.slot time{font-weight:800;color:var(--brand);min-width:74px;font-variant-numeric:tabular-nums;}
+.slot .t{flex:1;}
+.slot .t strong{display:block;font-size:.98rem;}
+.slot .t small{color:var(--muted);}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:16px 18px;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .ico{transition:transform .2s ease;color:var(--brand);}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 18px;}
+.faq-a p{font-size:.93rem;color:var(--muted);padding-bottom:16px;margin:0;}
+
+/* Actions bar (like / fav / copy / share) */
+.action-bar{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;}
+.act{
+  display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:8px 16px;font-size:.88rem;font-weight:600;color:#38605a;cursor:pointer;
+  font-family:inherit;transition:all .18s ease;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);}
+.act.on{background:#dff0eb;border-color:var(--brand-2);color:var(--brand);}
+.act:focus-visible{outline:3px solid rgba(42,157,143,.4);outline-offset:2px;}
+
+/* Footer */
+footer.site-footer{background:#153b34;color:#cfe4dd;padding:52px 0 28px;margin-top:20px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;margin-bottom:34px;}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:14px;letter-spacing:.04em;}
+footer p,footer li,footer a{color:#b7d4cc;font-size:.9rem;}
+footer a:hover{color:#fff;}
+footer li{margin-bottom:8px;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);padding-top:20px;
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.82rem;color:#93b6ad;
+}
+.brand-note{max-width:34ch;}
+
+/* Toast & modal */
+#toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+  background:#153b34;color:#fff;padding:10px 20px;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:200;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,40,35,.5);display:none;place-items:center;z-index:150;padding:20px;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:26px;box-shadow:var(--shadow);
+  position:relative;animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:10px;}
+.modal p{font-size:.94rem;color:var(--muted);}
+.modal .close{
+  position:absolute;top:12px;right:14px;background:none;border:0;font-size:1.2rem;cursor:pointer;color:var(--muted);
+}
+#backTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 8px 20px rgba(31,111,92,.35);z-index:120;
+}
+#backTop.show{display:block;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-art{order:-1;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .info-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .section{padding:44px 0;}
+  nav.main-nav{display:none;}
+  .menu-toggle{display:block;}
+  .nav-actions .btn-hidden-sm{display:none;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;gap:24px;}
+  .hero{padding:44px 0 40px;}
+  .search-bar{flex-direction:column;border-radius:16px;}
+  .search-bar button{width:100%;}
+  .slot{flex-wrap:wrap;gap:8px 16px;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"MovieTheater",
+  "name":"熊猫影院",
+  "description":"熊猫影院是面向城市家庭的社区影院品牌，提供亲子动画、文艺片、经典修复与主题观影活动。",
+  "url":"https://www.xiongmaoyingyuan.example/",
+  "image":"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1200&q=80",
+  "priceRange":"¥39-¥89",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"青禾路 88 号 3 层",
+    "addressLocality":"杭州",
+    "addressRegion":"浙江",
+    "addressCountry":"CN"
+  },
+  "openingHoursSpecification":[
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"10:00","closes":"23:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday"],"opens":"09:00","closes":"24:00"}
+  ],
+  "sameAs":["https://www.xiongmaoyingyuan.example/weibo","https://www.xiongmaoyingyuan.example/wechat"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="熊猫影院首页">
+      <span class="mark" aria-hidden="true">熊</span>
+      <span>熊猫影院</span>
+    </a>
+    <nav class="main-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#halls">主题影厅</a></li>
+        <li><a href="#program">本周片单</a></li>
+        <li><a href="#schedule">场次安排</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a href="#program" class="btn btn-ghost btn-hidden-sm">查看片单</a>
+      <a href="#top" class="btn btn-primary">立即选座</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mobileNav">☰</button>
+    </div>
+  </div>
+  <div class="mobile-nav container" id="mobileNav">
+    <ul>
+      <li><a href="#about">关于我们</a></li>
+      <li><a href="#halls">主题影厅</a></li>
+      <li><a href="#program">本周片单</a></li>
+      <li><a href="#schedule">场次安排</a></li>
+      <li><a href="#guide">观影指南</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="hero-title">熊猫影院<span>·</span>把一场好电影留在社区</h1>
+        <p class="sub">熊猫影院是一家扎根城市社区的连锁影院，专注亲子动画、文艺片、经典修复放映与主题观影活动。我们不追求影厅数量，而是希望每一次入场都像回家一样轻松：座椅够软，光线够柔，散场时门口正好有一杯热饮。</p>
+        <div class="hero-actions">
+          <a href="#program" class="btn btn-primary">浏览本周片单</a>
+          <a href="#halls" class="btn btn-ghost">了解主题影厅</a>
+        </div>
+        <div class="search-bar">
+          <label for="filmSearch" class="visually-hidden" style="position:absolute;left:-9999px;">搜索影片</label>
+          <input type="search" id="filmSearch" placeholder="搜索影片、类型或关键词，例如：动画 / 修复 / 亲子" autocomplete="off">
+          <button type="button" class="btn btn-primary" id="searchBtn">搜索</button>
+        </div>
+        <p class="search-hint" id="searchHint" aria-live="polite">试试输入「动画」「修复」「家庭」来筛选片单。</p>
+        <div class="hero-meta" style="margin-top:18px;">
+          <div><b>6</b> 个主题影厅</div>
+          <div><b>120+</b> 场月均放映</div>
+          <div><b>4.8</b> 观众综合评分</div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1000&q=80" alt="熊猫影院主题影厅内整齐排列的舒适座椅与柔和灯光" width="1000" height="750" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats band -->
+  <section class="info-band" aria-label="影院数据概览">
+    <div class="container info-grid">
+      <div class="stat"><b>2016</b><span>品牌创立年份</span></div>
+      <div class="stat"><b>3</b><span>城市社区门店</span></div>
+      <div class="stat"><b>98%</b><span>家庭观众满意度</span></div>
+      <div class="stat"><b>52</b><span>每周公益活动场次</span></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="container split">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">About Panda Cinema</span>
+          <h2 id="about-title">熊猫影院，一个不催促你离场的放映空间</h2>
+        </div>
+        <p>熊猫影院创立于 2016 年，最早只是青禾路社区里一间八十座的小影厅。十年间，团队把「社区影院」这四个字做细：入口处保留了一块可以写字的黑板，散场后观众会留下自己的一句话；亲子场次提前十分钟开灯，方便孩子适应；文艺片散场之后，影厅门口常设一张长桌，观众可以坐下来聊十五分钟。</p>
+        <p>我们相信，电影的价值不止在银幕上那两个小时。熊猫影院围绕「看什么、和谁看、看完去哪」重新设计了一条完整的观影路径：片单由选片小组每月讨论确定，兼顾院线新片与经典修复；影厅按主题区分，家庭厅、静音厅、怀旧厅各有自己的声音方案；吧台供应轻食与低糖饮品，散场时无需再赶去别处。</p>
+        <p>截至目前，熊猫影院已在杭州、苏州、成都开设三家社区门店，累计放映超过 1.2 万场。周末的亲子动画专场与每月一次的「熊猫修复夜」是最受欢迎的两个固定栏目，前者服务家庭观众，后者服务愿意为一部老电影专程而来的影迷。</p>
+        <div class="action-bar">
+          <button class="act" id="likeBtn" aria-pressed="false">♡ 喜欢 <span id="likeCount">128</span></button>
+          <button class="act" id="favBtn" aria-pressed="false">☆ 收藏</button>
+          <button class="act" id="copyBtn">🔗 复制链接</button>
+          <button class="act" id="shareBtn">📤 分享</button>
+        </div>
+      </div>
+      <div class="split-img">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=900&q=80" alt="熊猫影院放映厅内观众安静观影的场景，光线柔和" width="900" height="720" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Halls -->
+  <section class="section" id="halls" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);" aria-labelledby="halls-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Our Halls</span>
+        <h2 id="halls-title">六种主题影厅，对应六种观影心情</h2>
+        <p class="lead">熊猫影院不设置完全相同的标准厅。每个影厅在座椅间距、声学处理与灯光方案上都有差异，买票时可以按需求选择。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?w=800&q=80" alt="熊猫影院家庭厅内的宽大座椅与暖色照明" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">家庭厅</span>
+            <h3>亲子优先的宽松空间</h3>
+            <p>座椅间距加宽至 1.25 米，前排设儿童座椅垫，放映期间保留弱灯光带，方便家长照顾小朋友。</p>
+            <span class="price">¥49 起 / 人</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=800&q=80" alt="熊猫影院静音厅内简洁的深色墙面与剧场座椅" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">静音厅</span>
+            <h3>为文艺片准备的安静</h3>
+            <p>全场声学吸音处理，杜绝邻厅串音。座椅采用低回弹海绵，长时间观看修复长片也不易疲劳。</p>
+            <span class="price">¥59 起 / 人</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&q=80" alt="熊猫影院怀旧厅内复古胶片放映机装饰" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">怀旧厅</span>
+            <h3>老电影的第二遍生命</h3>
+            <p>每月一次「熊猫修复夜」，放映经过数字修复的经典作品，映前有十分钟选片人导赏。</p>
+            <span class="price">¥45 起 / 人</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=800&q=80" alt="熊猫影院星空厅顶部灯光与银幕" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">星空厅</span>
+            <h3>顶灯微亮的浪漫场景</h3>
+            <p>顶棚嵌入可调星点灯，只在情侣专场与午夜场开启。银幕亮度经过专门调校，兼顾氛围与清晰度。</p>
+            <span class="price">¥69 起 / 人</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?w=800&q=80" alt="熊猫影院小剧场内的可移动座椅与小型舞台" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">小剧场</span>
+            <h3>映后交流的多功能空间</h3>
+            <p>影厅可转换布局，散场后十分钟内变为对谈场地，用于导演见面会、影迷读书会与儿童电影课。</p>
+            <span class="price">¥55 起 / 人</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1603199506016-b9a594b593c0?w=800&q=80" alt="熊猫影院巨幕厅的大型银幕与环绕音响" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">巨幕厅</span>
+            <h3>只为大场面保留</h3>
+            <p>21 米宽银幕配全景声系统，每月只安排固定数量的商业大片场次，其余时间留给纪录片特别放映。</p>
+            <span class="price">¥89 起 / 人</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Program -->
+  <section class="section" id="program" aria-labelledby="program-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">This Week</span>
+        <h2 id="program-title">本周片单：从亲子动画到修复经典</h2>
+        <p class="lead">片单由熊猫影院选片小组每月讨论确定，兼顾院线新片、独立制作与经典修复。以下为本周在映与预售场次，可用下方标签快速筛选。</p>
+      </div>
+      <div class="chips" id="filterChips" role="group" aria-label="影片类型筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="动画" aria-pressed="false">亲子动画</button>
+        <button class="chip" data-filter="文艺" aria-pressed="false">文艺片</button>
+        <button class="chip" data-filter="修复" aria-pressed="false">经典修复</button>
+        <button class="chip" data-filter="纪录" aria-pressed="false">纪录片</button>
+      </div>
+      <div class="grid-3" id="filmList">
+        <article class="card film-card" data-title="山那边的邮差" data-type="文艺">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&q=80" alt="影片《山那边的邮差》对应的山路与清晨薄雾场景" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">文艺片</span>
+            <h3>山那边的邮差</h3>
+            <p>一部关于慢递与等待的长片，大量自然光拍摄。熊猫影院安排静音厅专场，映后有十五分钟影迷自由讨论。</p>
+            <span class="price">静音厅 · 每日 19:30</span>
+          </div>
+        </article>
+        <article class="card film-card" data-title="小熊猫找月亮" data-type="动画">
+          <img src="https://images.unsplash.com/photo-1516339901601-2e1b62dc0c45?w=800&q=80" alt="影片《小熊猫找月亮》对应的夜空与森林绘本风格画面" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">亲子动画</span>
+            <h3>小熊猫找月亮</h3>
+            <p>低龄友好的手绘动画，片长 78 分钟，对白简单。家庭厅每周末上午十点固定放映，映前有十分钟故事导入。</p>
+            <span class="price">家庭厅 · 周末 10:00</span>
+          </div>
+        </article>
+        <article class="card film-card" data-title="旧城三十六号" data-type="修复">
+          <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=800&q=80" alt="经典修复影片《旧城三十六号》对应的老城街景" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">经典修复</span>
+            <h3>旧城三十六号</h3>
+            <p>熊猫影院「修复夜」本月主题，4K 数字修复版首次在社区影院放映，映前由选片人做十分钟背景导赏。</p>
+            <span class="price">怀旧厅 · 周六 20:00</span>
+          </div>
+        </article>
+        <article class="card film-card" data-title="海雾里的灯塔" data-type="纪录">
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=800&q=80" alt="纪录片《海雾里的灯塔》对应的海岸与灯塔画面" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">纪录片</span>
+            <h3>海雾里的灯塔</h3>
+            <p>跟拍三组海岸守灯人的日常，节奏舒缓。巨幕厅特别场次配全景声，海浪声场是这部片最值得进影院的部分。</p>
+            <span class="price">巨幕厅 · 周日 15:00</span>
+          </div>
+        </article>
+        <article class="card film-card" data-title="纸飞机飞过冬天" data-type="动画">
+          <img src="https://images.unsplash.com/photo-1476231682828-37e571bc172f?w=800&q=80" alt="动画影片《纸飞机飞过冬天》对应的雪地与纸飞机画面" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">亲子动画</span>
+            <h3>纸飞机飞过冬天</h3>
+            <p>适合 6 岁以上孩子的成长故事，映后设「画出你的纸飞机」手工角，材料由熊猫影院吧台免费提供。</p>
+            <span class="price">家庭厅 · 周六 14:00</span>
+          </div>
+        </article>
+        <article class="card film-card" data-title="长街短梦" data-type="文艺">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800&q=80" alt="文艺片《长街短梦》对应的夜晚城市街道画面" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">文艺片</span>
+            <h3>长街短梦</h3>
+            <p>三段式城市夜行故事，星空厅情侣专场搭配低亮度顶灯。片尾曲结束后才亮场灯，留足情绪缓冲。</p>
+            <span class="price">星空厅 · 周五 21:00</span>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" style="display:none;color:var(--muted);margin-top:20px;">没有找到匹配的影片，换个关键词试试，例如「动画」「修复」。</p>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section class="section" id="schedule" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);" aria-labelledby="schedule-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Daily Schedule</span>
+        <h2 id="schedule-title">今日场次安排</h2>
+        <p class="lead">熊猫影院每日 10:00 开始放映，末场散场后仍保留吧台半小时，方便观众慢慢离场。以下为周四常规场次示意。</p>
+      </div>
+      <div class="schedule">
+        <div class="slot"><time datetime="10:00">10:00</time><div class="t"><strong>小熊猫找月亮</strong><small>家庭厅 · 亲子专场 · 余票 36</small></div><span class="tag">动画</span></div>
+        <div class="slot"><time datetime="13:30">13:30</time><div class="t"><strong>海雾里的灯塔</strong><small>巨幕厅 · 纪录片特别场 · 余票 22</small></div><span class="tag">纪录</span></div>
+        <div class="slot"><time datetime="16:00">16:00</time><div class="t"><strong>纸飞机飞过冬天</strong><small>家庭厅 · 手工角联动 · 余票 18</small></div><span class="tag">动画</span></div>
+        <div class="slot"><time datetime="19:30">19:30</time><div class="t"><strong>山那边的邮差</strong><small>静音厅 · 映后自由讨论 · 余票 41</small></div><span class="tag">文艺</span></div>
+        <div class="slot"><time datetime="21:00">21:00</time><div class="t"><strong>长街短梦</strong><small>星空厅 · 情侣专场 · 余票 12</small></div><span class="tag">文艺</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section class="section" id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Visit Guide</span>
+        <h2 id="guide-title">第一次来熊猫影院？这份指南帮你少走弯路</h2>
+        <p class="lead">从购票、取票到散场离场，熊猫影院把流程压到最短。以下六个细节是新观众最常问到的。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h3>购票与取票</h3>
+          <p>线上购票后凭二维码直接入场，无需换取纸质票；如需纪念票根，可在吧台免费打印一张。熊猫影院支持开场前 30 分钟内免费改签一次，改签不收取手续费。</p>
+          <h3>儿童与家庭</h3>
+          <p>家庭厅允许 3 岁以下儿童在家长陪同下入场，并提供增高坐垫。亲子专场放映时全场保留弱灯光带，音量较标准场次下调约 3 分贝，避免惊吓低龄观众。</p>
+          <h3>吧台与轻食</h3>
+          <p>吧台供应低糖气泡饮、热可可与现烤小食，全部可在手机上提前点单，散场时凭取餐码领取。观影厅内不设热食，避免气味干扰。</p>
+        </div>
+        <div>
+          <h3>交通与停车</h3>
+          <p>熊猫影院青禾路店位于地铁 4 号线青禾站 B 口步行 260 米，商场地下车库对观影观众提供 2 小时免费停车，凭当日票根在吧台登记即可。</p>
+          <h3>无障碍与特殊需求</h3>
+          <p>每个影厅均设有轮椅席位与无障碍通道，静音厅提供助听设备借用。如有特殊需求，可在购票备注中说明，工作人员会提前联系确认。</p>
+          <h3>退场与周边</h3>
+          <p>熊猫影院鼓励观众看完片尾字幕再离场，星空厅与怀旧厅会延迟亮场灯。散场后步行五分钟即可到达青禾路夜市区，适合与朋友继续聊聊刚才的电影。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#fff;border-top:1px solid var(--line);" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于熊猫影院的常见问题</h2>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">熊猫影院和普通商业影院有什么区别？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>熊猫影院以社区门店为单位，影厅数量少但主题细分明确，片单兼顾院线新片与修复经典，并保留大量映后交流与亲子活动场次。我们更在意观众散场后的停留时间，而不是单日排片量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">带孩子看片，选哪个影厅更合适？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议选择家庭厅的亲子专场，座椅间距更宽，放映期间保留弱灯光带，音量也经过下调。周末上午十点的场次最适合低龄观众，孩子情绪更稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">「熊猫修复夜」多久举办一次？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每月一次，固定在怀旧厅举办，放映经过数字修复的经典作品。映前有十分钟选片人导赏，映后视片长安排自由交流，具体日期会在每月初公布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以临时改签或退票吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>开场前 30 分钟内可免费改签一次，改签不收取手续费。如需退票，开场前 2 小时以上可全额退款，2 小时内退票收取少量手续费，具体以购票页面说明为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">熊猫影院接受团体包场吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>接受。小剧场与家庭厅均可包场，适合生日会、班级活动与小型公司团建。包场可自选片单，也可由选片小组按主题推荐，需提前七个工作日预约。</p></div>
+        </div>
+      </div>
+      <div class="action-bar" style="margin-top:26px;">
+        <button class="act" id="reportBtn">⚠ 内容反馈</button>
+        <button class="act" id="submitBtn">✎ 投稿入口</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>熊猫影院</h4>
+        <p class="brand-note">以社区为单位的连锁影院，专注亲子动画、文艺片与经典修复放映，让每一场电影都有被认真对待的空间。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#halls">主题影厅</a></li>
+          <li><a href="#program">本周片单</a></li>
+          <li><a href="#schedule">场次安排</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观众服务</h4>
+        <ul>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">团体包场</a></li>
+          <li><a href="#faq">内容反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>青禾路 88 号 3 层</li>
+          <li>营业时间 10:00 – 23:00</li>
+          <li>服务热线 400-800-2016</li>
+          <li>合作邮箱 hello@xiongmaoyingyuan.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 熊猫影院 版权所有</span>
+      <span>本页面为品牌展示页，排片与价格以门店实际公布为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mobileNav = document.getElementById('mobileNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mobileNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  mobileNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mobileNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+    showToast(liked ? '已记录你的喜欢' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已加入收藏，下次可在会员中心查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: document.title, text: '熊猫影院 · 社区里的观影空间', url: window.location.href };
+    if (navigator.share){
+      navigator.share(data).catch(function(){});
+    } else {
+      showToast('可复制链接后分享给朋友');
+    }
+  });
+
+  /* 影片筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterChips .chip'));
+  var filmCards = Array.prototype.slice.call(document.querySelectorAll('.film-card'));
+  var searchInput = document.getElementById('filmSearch');
+  var searchHint = document.getElementById('searchHint');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    filmCards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var title = card.getAttribute('data-title').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchType = currentFilter === 'all' || type === currentFilter;
+      var matchQuery = q === '' || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchType && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if (show) shown++;
+    });
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+    if (q !== ''){
+      searchHint.innerHTML = '当前关键词：<strong>' + searchInput.value.trim() + '</strong>，匹配 ' + shown + ' 部影片。';
+    } else {
+      searchHint.textContent = '试试输入「动画」「修复」「家庭」来筛选片单。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选片单');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if (!open){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 24 + 'px';
+      }
+    });
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if (e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('内容反馈', '感谢你帮助熊猫影院改进内容。请将具体问题发送至 hello@xiongmaoyingyuan.example，我们会在两个工作日内回复。');
+  });
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口', '熊猫影院欢迎影迷投稿影评与观影笔记，优秀稿件将出现在每月「修复夜」映前导赏中。投稿邮箱：hello@xiongmaoyingyuan.example。');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 420){
+      backTop.classList.add('show');
+    } else {
+      backTop.classList.remove('show');
+    }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+  </html>
